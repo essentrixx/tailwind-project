@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-own-primary: #7970ea;
+    --color-own-border: #e6e6ed;
+}
