@@ -5,3 +5,21 @@
     --color-own-primary: #7970ea;
     --color-own-border: #e6e6ed;
 }
+
+@layer utilities {
+    .paddings {
+        @apply xl:px-20 lg:px-16 md:px-10 px-5;
+    }
+
+    .btns {
+        @apply lg:flex hidden bg-own-primary px-4 py-[6px] text-white font-semibold rounded-md;
+    }
+
+    .outline-btns {
+        @apply border-[2px] border-own-primary px-4 py-[6px] text-own-primary font-semibold rounded-md;
+    }
+}
+
+.herobgimgs {
+    background-position: -5% 90%;
+}
