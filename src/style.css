@@ -12,11 +12,15 @@
     }
 
     .btns {
-        @apply lg:flex hidden bg-own-primary px-4 py-[6px] text-white font-semibold rounded-md;
+        @apply lg:flex  bg-own-primary px-4 py-[6px] text-white font-semibold rounded-md;
     }
 
     .outline-btns {
         @apply border-[2px] border-own-primary px-4 py-[6px] text-own-primary font-semibold rounded-md;
+    }
+
+    .section-headings {
+        @apply md:text-4xl text-3xl md:font-bold font-bold;
     }
 }
 
